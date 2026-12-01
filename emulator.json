@@ -3,7 +3,7 @@
   "id": "snesemu",
   "system": "snes",
   "system_name": "Super Nintendo Entertainment System",
-  "about": "A Super Nintendo emulator in Rust, written from scratch from public documentation and tests. It needs no BIOS or boot ROM.",
+  "about": "A Super Nintendo emulator in Rust, written from scratch. It needs no BIOS or boot ROM.",
   "source": "emuforge/snesemu",
   "docs": "/snesemu/",
   "media": "/snesemu-compatibility/"
